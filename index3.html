@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style2.css">
+    <title>Посещение школьного IT-клуба</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О клубе</a></li>
+                <li><a href="#schedule">Расписание</a></li>
+                <li><a href="#register">Запись</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="home">
+        <h1>Посещение школьного IT-клуба</h1>
+        <section id="about">
+            <h2>О нашем IT-клубе</h2>
+            <p>Мы предлагаем следующие основные направления обучения:</p>
+            <ul>
+                <li>Python-программирование</li>
+                <li>Web-дизайн и верстка</li>
+                <li>Робототехника</li>
+            </ul>
+            <figure>
+                 <img src="pusheen.jpg" alt="Фото IT-клуба" width="300">
+                <figcaption>Учащиеся IT-клуба за работой над коллективным проектом</figcaption>
+            </figure>
+        </section>
+        <section id="schedule">
+            <h2>Расписание занятий</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Дни</th>
+                        <th>Время</th>
+                        <th>Кабинет</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Понедельник, Среда</td>
+                        <td>15:00 – 16:30</td>
+                        <td>Кабинет 301</td>
+                    </tr>
+                    <tr>
+                        <td>Вторник, Четверг</td>
+                        <td>15:30 – 17:00</td>
+                        <td>Кабинет 305</td>
+                    </tr>
+                    <tr>
+                        <td>Пятница</td>
+                        <td>16:00 – 17:30</td>
+                        <td>Робототехническая лаборатория</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="register">
+            <h2>Запись в клуб</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Имя:</label><br>
+                    <input type="text" id="name" name="name" required placeholder="Введите ваше имя">
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                </p>
+
+                <p>
+                    <label for="grade">Класс:</label><br>
+                    <select id="grade" name="grade" required>
+                        <option value="" disabled selected>Выберите ваш класс</option>
+                        <option value="5">5 класс</option>
+                        <option value="6">6 класс</option>
+                        <option value="7">7 класс</option>
+                        <option value="8">8 класс</option>
+                        <option value="9">9 класс</option>
+                        <option value="10">10 класс</option>
+                        <option value="11">11 класс</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label>
+                        <input type="checkbox" name="consent" required>
+                        Даю согласие на обработку персональных данных
+                    </label>
+                </p>
+
+                <p>
+                    <button type="submit">Отправить заявку</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Школьный IT-клуб. Все права защищены.</p>
+        <p>Обратная связь: <a href="mailto:info@gymnasia.ru">info@gymnasia.ru</a></p>
+    </footer>
+</body>
+</html>
